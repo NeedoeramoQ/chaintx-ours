@@ -1,0 +1,321 @@
+{
+ "_comment": "ChainTx-ours network registry. Testnets RUN now. Mainnets are CONFIG ONLY: execution gated behind explicit Nee approval (standing rule) + env CHAINTX_ALLOW_MAINNET=1 + --i-understand-mainnet flag. Verify every mainnet DEX router address on explorer before any mainnet use.",
+ "networks": {
+  "arbitrum": {
+   "chainId": 42161,
+   "dexRouters": [
+    {
+     "address": "0x4752ba5dbc23f44d87875ddd192936a554e8dd02",
+     "name": "Uniswap V2 (Arbitrum)",
+     "type": "univ2",
+     "weth": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+     "verifiedReadOnly": false,
+     "note": "address returned no code in dry-run 2026-12-17, MUST verify/replace before mainnet use"
+    }
+   ],
+   "explorer": "https://arbiscan.io",
+   "kind": "mainnet",
+   "native": "ETH",
+   "rpc": "https://arb1.arbitrum.io/rpc",
+   "quote": {
+    "symbol": "USDC",
+    "address": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+    "decimals": 6
+   }
+  },
+  "arc": {
+   "chainId": 5042002,
+   "dexRouters": [
+    {
+     "name": "NEUS own router",
+     "type": "neus"
+    }
+   ],
+   "explorer": "https://explorer.testnet.arc.io",
+   "kind": "testnet",
+   "native": "USDC",
+   "neusDeployment": "arc"
+  },
+  "avalanche": {
+   "chainId": 43114,
+   "dexRouters": [
+    {
+     "address": "0x60ae616a2155ee3d9a6855a7180961a4b85a78f1",
+     "name": "TraderJoe V2.1",
+     "type": "univ2-like",
+     "weth": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+     "verifiedReadOnly": false
+    }
+   ],
+   "explorer": "https://snowtrace.io",
+   "kind": "mainnet",
+   "native": "AVAX",
+   "rpc": "https://api.avax.network/ext/bc/C/rpc"
+  },
+  "base": {
+   "chainId": 8453,
+   "dexRouters": [
+    {
+     "address": "0x4752ba5dbc23f44d87875ddd192936a554e8dd02",
+     "name": "Uniswap V2 (Base)",
+     "type": "univ2",
+     "weth": "0x4200000000000000000000000000000000000006",
+     "verifiedReadOnly": false,
+     "note": "address returned no code in dry-run 2026-12-17, MUST verify/replace before mainnet use"
+    }
+   ],
+   "explorer": "https://basescan.org",
+   "kind": "mainnet",
+   "native": "ETH",
+   "rpc": "https://mainnet.base.org",
+   "quote": {
+    "symbol": "USDC",
+    "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "decimals": 6
+   }
+  },
+  "bsc": {
+   "chainId": 56,
+   "dexRouters": [
+    {
+     "address": "0x10ed43c718714eb63d5aa57b78b54704e256024e",
+     "name": "PancakeSwap V2",
+     "type": "univ2",
+     "weth": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+     "verifiedReadOnly": true
+    }
+   ],
+   "explorer": "https://bscscan.com",
+   "kind": "mainnet",
+   "native": "BNB",
+   "rpc": "https://bsc-dataseed.binance.org",
+   "quote": {
+    "symbol": "USDT",
+    "address": "0x55d398326f99059ff775485246999027b3197955",
+    "decimals": 18
+   }
+  },
+  "celo": {
+   "chainId": 42220,
+   "dexRouters": [
+    {
+     "address": "0x9439b3f81a89d0cf2070b1259b33a48a8b0b41c5",
+     "name": "Ubeswap V2",
+     "type": "univ2",
+     "weth": "0x471ece3750da2ab88b959434954983bdf1b85b4b",
+     "verifiedReadOnly": false
+    }
+   ],
+   "explorer": "https://celoscan.io",
+   "kind": "mainnet",
+   "native": "CELO",
+   "rpc": "https://forno.celo.org"
+  },
+  "celoSepolia": {
+   "chainId": 11142220,
+   "dexRouters": [
+    {
+     "name": "NEUS own router",
+     "type": "neus"
+    }
+   ],
+   "explorer": "https://celo-sepolia.blockscout.com",
+   "kind": "testnet",
+   "native": "CELO",
+   "neusDeployment": "celoSepolia"
+  },
+  "dogeos": {
+   "chainId": 6281971,
+   "dexRouters": [
+    {
+     "name": "NEUS own router",
+     "type": "neus"
+    }
+   ],
+   "explorer": "https://dogeos-testnet.l2scan.co",
+   "kind": "testnet",
+   "native": "DOGE",
+   "neusDeployment": "dogeos"
+  },
+  "elyon": {
+   "chainId": 51516216,
+   "dexRouters": [
+    {
+     "name": "NEUS own router",
+     "type": "neus"
+    }
+   ],
+   "explorer": "https://explorer.elyon.network",
+   "kind": "testnet",
+   "native": "ELN",
+   "neusDeployment": "elyon"
+  },
+  "ethereum": {
+   "chainId": 1,
+   "dexRouters": [
+    {
+     "address": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+     "name": "Uniswap V2",
+     "type": "univ2",
+     "weth": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+     "verifiedReadOnly": false
+    }
+   ],
+   "explorer": "https://etherscan.io",
+   "kind": "mainnet",
+   "native": "ETH",
+   "rpc": "https://ethereum-rpc.publicnode.com",
+   "quote": {
+    "symbol": "USDT",
+    "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "decimals": 6
+   }
+  },
+  "hoodi": {
+   "chainId": 560048,
+   "dexRouters": [
+    {
+     "name": "NEUS own router",
+     "type": "neus"
+    }
+   ],
+   "explorer": "https://hoodi.etherscan.io",
+   "kind": "testnet",
+   "native": "ETH",
+   "neusDeployment": "hoodi"
+  },
+  "litvm": {
+   "chainId": 4441,
+   "dexRouters": [
+    {
+     "name": "NEUS own router",
+     "type": "neus"
+    }
+   ],
+   "explorer": "https://explorer.testnet.liteforge.zeeve.net",
+   "kind": "testnet",
+   "native": "zkLTC",
+   "neusDeployment": "litvm"
+  },
+  "optimism": {
+   "chainId": 10,
+   "dexRouters": [
+    {
+     "address": "0x4752ba5dbc23f44d87875ddd192936a554e8dd02",
+     "name": "Uniswap V2 (Optimism)",
+     "type": "univ2",
+     "weth": "0x4200000000000000000000000000000000000006",
+     "verifiedReadOnly": false,
+     "note": "address returned no code in dry-run 2026-12-17, MUST verify/replace before mainnet use"
+    }
+   ],
+   "explorer": "https://optimistic.etherscan.io",
+   "kind": "mainnet",
+   "native": "ETH",
+   "rpc": "https://mainnet.optimism.io"
+  },
+  "polygon": {
+   "chainId": 137,
+   "dexRouters": [
+    {
+     "address": "0xa5e0829caced8ff1959a48f5fff2903c41216adc",
+     "name": "QuickSwap V2",
+     "type": "univ2",
+     "weth": "0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270",
+     "verifiedReadOnly": false
+    }
+   ],
+   "explorer": "https://polygonscan.com",
+   "kind": "mainnet",
+   "native": "POL",
+   "rpc": "https://polygon-rpc.com",
+   "quote": {
+    "symbol": "USDT",
+    "address": "0xc2132D05D31c914a07Ebfd27a6a2b3E748C81cF",
+    "decimals": 6
+   }
+  },
+  "robinhood": {
+   "chainId": 46630,
+   "dexRouters": [
+    {
+     "name": "NEUS own router",
+     "type": "neus"
+    }
+   ],
+   "explorer": "https://explorer.testnet.chain.robinhood.com",
+   "kind": "testnet",
+   "native": "ETH",
+   "neusDeployment": "robinhood"
+  },
+  "sepolia": {
+   "chainId": 11155111,
+   "dexRouters": [
+    {
+     "name": "NEUS own router",
+     "type": "neus"
+    }
+   ],
+   "explorer": "https://sepolia.etherscan.io",
+   "kind": "testnet",
+   "native": "ETH",
+   "neusDeployment": "sepolia"
+  },
+  "tempo": {
+   "chainId": 42431,
+   "dexRouters": [
+    {
+     "name": "NEUS Tempo router",
+     "type": "neus-tempo"
+    }
+   ],
+   "explorer": "https://explore.testnet.tempo.xyz",
+   "kind": "testnet",
+   "native": "pathUSD",
+   "neusDeployment": "tempo",
+   "quoteDecimals": 6,
+   "quoteToken": "0x20c0000000000000000000000000000000000000"
+  },
+  "solana": {
+   "kind": "mainnet",
+   "chainId": null,
+   "native": "SOL",
+   "rpc": "https://api.mainnet-beta.solana.com",
+   "explorer": "https://solscan.io",
+   "dexRouters": [
+    {
+     "name": "Jupiter/Raydium",
+     "type": "solana",
+     "note": "non-EVM, config only, needs separate adapter"
+    }
+   ]
+  }
+ },
+ "rotation": {
+  "_comment": "Per-chain sub-wallet funding + trade slice (native units). Ample-fuel chains only in v1; celo/robinhood scarce = skip.",
+  "arc": {
+   "floor": "1",
+   "fundPerWallet": "5",
+   "sliceMax": "1.2",
+   "sliceMin": "0.4"
+  },
+  "dogeos": {
+   "floor": "0.4",
+   "fundPerWallet": "2",
+   "sliceMax": "0.5",
+   "sliceMin": "0.15"
+  },
+  "elyon": {
+   "floor": "0.2",
+   "fundPerWallet": "1",
+   "sliceMax": "0.25",
+   "sliceMin": "0.08"
+  },
+  "tempo": {
+   "floor": "1000",
+   "fundPerWallet": "5000",
+   "sliceMax": "1200",
+   "sliceMin": "400"
+  }
+ }
+}

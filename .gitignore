@@ -1,0 +1,12 @@
+private/
+logs/
+*.log
+.env
+*.env
+*.key
+*.pem
+wallets.json
+*BACKUP*
+node_modules/
+*.zip
+.DS_Store
