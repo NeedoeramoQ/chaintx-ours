@@ -1,5 +1,7 @@
 # ChainTx-ours — NEUS multi-wallet toolkit
 
+> **Motto: DYOR — build real organic mainnet-testnet project, free zero costs only. 🦞**
+
 Our own version of the ChainTx-style toolkit, built for NEUS. Keys stay on the
 VM (`private/wallets.json`, mode 0600) — never in a browser, never in chat.
 0% platform fee, trades only on our own NEUS pools (testnet) or configured
