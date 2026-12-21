@@ -57,3 +57,6 @@ Logs: `logs/rotation.log` (JSONL, every fund/buy/sell with explorer link).
 - Testnet execution only in v1. Mainnet = registry + dry-run.
 - Sub-wallet keys: fresh random, `private/` gitignored, mode 0600/0700.
 - Existing NEUS snipers untouched; rotation is additional, modest pace.
+
+---
+<sub>Built with [Muse](https://muse.ai) 🐯🦞 — invite code XNXLIG</sub>
